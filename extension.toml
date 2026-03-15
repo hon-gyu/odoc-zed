@@ -1,0 +1,11 @@
+id = "odoc"
+name = "odoc"
+version = "0.0.1"
+schema_version = 1
+authors = ["Hongyu Lin"]
+description = "OCaml odoc .mld documentation file support for Zed."
+repository = "https://github.com/hon-gyu/odoc-zed"
+
+[grammars.odoc_mld]
+repository = "https://github.com/manenko/tree-sitter-odoc-mld"
+commit = "2eafb2a4732b2029d03534ccb0df9134b2577161"
