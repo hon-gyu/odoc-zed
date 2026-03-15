@@ -1,5 +1,5 @@
 name = "odoc"
-grammar = "odoc"
+grammar = "odoc_mld"
 path_suffixes = ["mld"]
 tab_size = 2
 brackets = [
